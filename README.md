@@ -1,32 +1,38 @@
-# NetAutomate - Automated Network Performance & Security Scanner
+# NetAutomate - "Who Is Home?" Network Discovery Scanner
 
-## 📌 Project Description
-**NetAutomate** is a Python-based tool designed to automate network traffic analysis and vulnerability scanning, directly addressing network engineering workflows. It utilizes **raw socket programming** and **Scapy** to capture TCP/IP packets, analyze protocol distribution, and detect unencrypted data. The project also includes automated port scanning and latency monitoring, containerized with **Docker** to ensure consistent performance across virtualized environments.
+## 📌 Project Overview
+NetAutomate is a Python-based network reconnaissance tool designed to automate device discovery and performance auditing. By utilizing **raw socket programming** via the **Scapy** library, the system identifies active devices on a local subnet, measures their connection latency, and audits open ports for security vulnerabilities.
+
+## 🚀 Key Features
+* **Automated Device Discovery:** Utilizes ARP (Address Resolution Protocol) to map active IP addresses to physical MAC addresses.
+* **Performance Monitoring:** Implements ICMP-based latency tracking to measure network response times in milliseconds.
+* **Security Auditing:** Features a TCP SYN port scanner to identify open services (e.g., HTTP on Port 80) and potential unencrypted data risks.
+* **Data Intelligence:** Uses **Pandas** to aggregate network data into structured DataFrames and export them to CSV reports.
+* **Virtualization:** Containerized with **Docker** to ensure consistent performance across different virtualized environments.
 
 ## 🛠️ Tech Stack
 * **Language:** Python
-* **Libraries:** Scapy, Pandas
+* **Network Library:** Scapy
+* **Data Processing:** Pandas
+* **Containerization:** Docker
 * **Protocols:** TCP/IP, ARP, ICMP
-* **DevOps:** Docker
-* **Environment:** Linux Shell
 
-## 🚀 Key Features
-* **ARP Network Discovery:** Scans local subnets (e.g., 172.20.10.0/28) to identify active devices and map IP to MAC addresses.
-* **Latency Monitoring:** Measures network performance by calculating RTT (Round Trip Time) via ICMP echo requests.
-* **Security Auditing:** Performs automated TCP SYN scanning on common ports (80, 443, 22) to detect potential vulnerabilities.
-* **Data Reporting:** Uses Pandas to structure results and export them to a professional CSV format.
-
-
-
-## 📥 Installation
+## 📥 Installation & Setup
 
 ### 1. Prerequisites
 * **Python 3.10+**
-* **Npcap (Windows Only):** Must be installed in "WinPcap API-compatible Mode" to allow raw socket access.
+* **Npcap (Windows):** Required for raw packet access. Install from [npcap.com](https://npcap.com/) with "WinPcap API-compatible Mode" enabled.
 
-### 2. Setup
+### 2. Environment Setup
 ```bash
 # Clone the repository
+git clone [https://github.com/kvya6/NetAutomate.git](https://github.com/kvya6/NetAutomate.git)
+cd NetAutomate
+
+# Create a virtual environment
+python -m venv .venv
+# Activate on Windows: .venv\Scripts\activate
+# Activate on Linux/Mac: source .venv/bin/activate
 
 # Install dependencies
 pip install scapy pandas
