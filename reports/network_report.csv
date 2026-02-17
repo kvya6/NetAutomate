@@ -1,0 +1,4 @@
+IP Address,MAC Address,Latency,Open Ports
+172.20.10.1,7a:a7:c7:5b:77:64,75.98ms,None
+172.20.10.3,74:97:79:b5:ea:7d,23.14ms,None
+172.20.10.10,38:77:07:d1:31:2f,32.50ms,80
